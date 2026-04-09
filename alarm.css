@@ -1,0 +1,53 @@
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    font-weight: 400;
+    margin: auto;
+}
+main p{
+    margin-top: 2rem;
+    font-size: 30px;
+    font-weight: 400;
+}
+.time-container{
+    display: flex;     
+    flex-direction: column;
+    align-items: center;
+}
+#alarm-button{
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#alarm-button:hover{
+    background-color: #45a049;
+}
+#alarm-time{
+    padding: 0.5rem;
+    font-size: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+main form{
+    display: flex;     
+    flex-direction: column;
+    align-items: center;
+   
+
+}

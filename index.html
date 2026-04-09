@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainBell</title>
+    <link rel="icon" href="alarm.png" type="image/png">
+    <link rel="stylesheet" href="alarm.css">    
+</head>
+<body>
+    <main>
+        <img src="alarm.png" alt="Alarm Clock Icon" class="alarm-icon">
+    <header>BrainBell</header>
+    <h1 id="time"></h1>
+
+    <div class="time-container">
+        <p>Set time</p>
+        <form>
+            <input type="time" id="alarm-time">
+            <button type="submit" id="alarm-button">Set Alarm</button>
+        </form>
+    </div>
+    </main>
+    <script>
+        let time = document.getElementById('time');
+       
+        setInterval(() => {
+             let localTime = new Date();
+        time.innerHTML = localTime.toLocaleTimeString();
+        }, 1000);
+    </script>
+</body>
+</html>
