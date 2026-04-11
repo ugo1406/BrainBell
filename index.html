@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BrainBell</title>
     <link rel="icon" href="alarm.png" type="image/png">
-    <link rel="stylesheet" href="alarm.css">    
+    <link rel="stylesheet" href="alarm.css">   
+   <script src="alarm.js" defer></script>
 </head>
 <body>
     <main>
@@ -17,17 +18,11 @@
         <p>Set time</p>
         <form>
             <input type="time" id="alarm-time">
-            <button type="submit" id="alarm-button">Set Alarm</button>
+            <button type="button" id="alarm-button">Set Alarm</button>
+            <button type="button" id="clear-alarm">Clear Alarm</button>
         </form>
     </div>
+    <audio id="alarm-sound" src="alarm.mp3"></audio>
     </main>
-    <script>
-        let time = document.getElementById('time');
-       
-        setInterval(() => {
-             let localTime = new Date();
-        time.innerHTML = localTime.toLocaleTimeString();
-        }, 1000);
-    </script>
 </body>
 </html>

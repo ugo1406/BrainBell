@@ -31,9 +31,22 @@ main p{
     border-radius: 5px;
     cursor: pointer;
 }
+#clear-alarm{
+       margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: 20px;
+    background-color: #558b57;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 #alarm-button:hover{
     background-color: #45a049;
 }
+#clear-alarm:hover{
+    background-color: #4a7c4a;
+} 
 #alarm-time{
     padding: 0.5rem;
     font-size: 20px;
