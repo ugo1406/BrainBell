@@ -46,6 +46,8 @@ function triggerAlarmSound(){
 
     questionCount = 0;
     randomQuiz();
+
+    document.getElementById('clear-alarm').style.display= 'none'
 }
 
 //  ONE question
