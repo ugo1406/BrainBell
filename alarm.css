@@ -64,3 +64,17 @@ main form{
    
 
 }
+
+.math-question{
+    display: flex;     
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}   
+#answer-box{
+    padding: 0.5rem;
+    font-size: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
